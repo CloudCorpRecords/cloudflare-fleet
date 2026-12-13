@@ -1,14 +1,14 @@
 # Deploy guide
 
-Account ID: `b2615ca57289e9ae87e18b1dfe6d7079` (from the dashboard URL Rene shared 2026-11-06).
-Login email: cloudtheboy@gmail.com · Plan: Free.
+Account ID: `your-account-id` (from the dashboard URL).
+Login email: your Cloudflare account email · Plan: Free.
 
 ## One-time setup (per machine)
 
 ```bash
 npm install -g wrangler   # or use npx wrangler in each project (wrangler is a devDependency)
-npx wrangler login        # opens Cloudflare in the browser; sign in as cloudtheboy@gmail.com
-npx wrangler whoami       # must show account b2615ca57289e9ae87e18b1dfe6d7079
+npx wrangler login        # opens Cloudflare in the browser; sign in with your Cloudflare account email
+npx wrangler whoami       # must show your account ID (your-account-id)
 ```
 
 ## Per project
@@ -54,6 +54,6 @@ npx wrangler deploy
 `.github/workflows/deploy.yml` is a manual-dispatch workflow. It needs two repo secrets:
 
 - `CLOUDFLARE_API_TOKEN` — create at dash.cloudflare.com → My Profile → API Tokens → "Edit Cloudflare Workers" template
-- `CLOUDFLARE_ACCOUNT_ID` — `b2615ca57289e9ae87e18b1dfe6d7079`
+- `CLOUDFLARE_ACCOUNT_ID` — `your-account-id`
 
 Never commit either value. After any deploy, verify the live URL with a real request and update PROJECTS.md + projects.json in the same commit.
