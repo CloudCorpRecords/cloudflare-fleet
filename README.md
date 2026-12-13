@@ -2,7 +2,7 @@
 
 **Everything Rene runs on Cloudflare. One repo, one source of truth.**
 
-Account: `b2615ca57289e9ae87e18b1dfe6d7079` · Workers Free (100k requests/day) · Owner: Rene Turcios (CloudCorpRecords)
+Account: `your-account-id` · Workers Free (100k requests/day) · Owner: Rene Turcios (CloudCorpRecords)
 Account verified live 2026-11-06: member since Aug 16, 2024, email verified, workers.dev subdomain `xod-post.workers.dev`. All three projects below deployed and smoke-tested 2026-11-06.
 
 | Project | What it does | Stack | Status |
